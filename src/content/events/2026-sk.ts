@@ -69,7 +69,7 @@ export const eventContent2026Sk: EventContent = {
         {
           time: "16:40~17:30",
           title: { ko: "‘표준화’ 의미 공유 및 검토 유의사항" },
-          detail: { ko: "안산강서고등학교 교사 정은식" },
+          detail: { ko: "현장 교사" },
           tone: "default"
         },
         {
